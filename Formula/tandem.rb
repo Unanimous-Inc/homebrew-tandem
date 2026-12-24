@@ -1,17 +1,17 @@
 class Tandem < Formula
   desc "Language that compiles to native code through LLVM"
   homepage "https://github.com/Unanimous-Inc/tandem"
-  version "4.12.1"
+  version "4.13.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Unanimous-Inc/tandem/releases/download/v4.12.1/tandem-4.12.1-macos-arm64.tar.gz"
-      sha256 "ad1e56679b6eecde50fd76fca1bffc1abd244f865fd6e9381239f7cd3a1e5f7d"
+      url "https://github.com/Unanimous-Inc/tandem/releases/download/v4.13.0/tandem-4.13.0-macos-arm64.tar.gz"
+      sha256 "00cf2b8a6e9085999d2f64a4077c321dc81dab2aca4c20a61d900b61930c6ee5"
     end
     on_intel do
-      url "https://github.com/Unanimous-Inc/tandem/releases/download/v4.12.1/tandem-4.12.1-macos-x86_64.tar.gz"
-      sha256 "591a699f11ea81ad6c06d32c7634e75984c595652b01d321f45a7ad3e70b7d72"
+      url "https://github.com/Unanimous-Inc/tandem/releases/download/v4.13.0/tandem-4.13.0-macos-x86_64.tar.gz"
+      sha256 "8a8924c14bd55e7e664c1e68befce2896bea0c9bef46490bff9cab841fc8eb55"
     end
   end
 
