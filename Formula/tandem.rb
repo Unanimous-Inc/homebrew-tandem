@@ -1,5 +1,5 @@
 class Tandem < Formula
-  desc "Language that compiles to native code through LLVM"
+  desc "Small TypeScript-flavoured language that compiles to native code"
   homepage "https://github.com/Unanimous-Inc/tandem"
   version "4.13.0"
   license "MIT"
